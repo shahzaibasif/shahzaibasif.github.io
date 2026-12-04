@@ -689,23 +689,22 @@ h1.hero-title {
   transform: translateX(4px);
 }
 
-/* Upwork CTA styles */
-.btn-upwork {
+/* Fiverr CTA styles */
+.btn-fiverr {
   display: inline-flex;
   align-items: center;
   gap: 10px;
   padding: 12px 18px;
   border-radius: 100px;
-  background: linear-gradient(180deg, #14A800, #108A00);
+  background: linear-gradient(180deg, #1dbf73, #159b5d);
   color: #fff;
   font-weight: 600;
   text-decoration: none;
-  box-shadow: 0 8px 24px -8px rgba(15,168,90,0.4);
+  box-shadow: 0 8px 24px -8px rgba(29,191,115,0.4);
 }
 
-.btn-upwork svg { flex-shrink: 0; color: #fff; }
-.btn-upwork-text { font-size: 13px; }
-.btn-upwork:hover { transform: translateY(-3px); box-shadow: 0 14px 36px -12px rgba(15,168,90,0.45); }
+.btn-fiverr-text { font-size: 13px; }
+.btn-fiverr:hover { transform: translateY(-3px); box-shadow: 0 14px 36px -12px rgba(29,191,115,0.45); }
 
 .hero-stats {
   display: grid;
@@ -1656,7 +1655,7 @@ section {
 /* Profile cards */
 .profile-cards {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: 16px;
   margin-bottom: 64px;
 }
@@ -1719,8 +1718,8 @@ section {
   .profile-cards { grid-template-columns: 1fr; }
 }
 
-/* Upwork promo — theme-aware and responsive */
-.upwork-promo {
+/* Fiverr promo — theme-aware and responsive */
+.fiverr-promo {
   margin: 24px 0 16px;
   padding: 18px;
   border-radius: 12px;
@@ -1732,18 +1731,18 @@ section {
   box-shadow: var(--shadow-card);
   color: var(--ink);
 }
-.upwork-promo .promo-title {
+.fiverr-promo .promo-title {
   font-weight: 700;
-  color: var(--lime);
+  color: #1dbf73;
   margin-bottom: 6px;
 }
-.upwork-promo .promo-desc {
+.fiverr-promo .promo-desc {
   color: var(--ink-dim);
   font-size: 15px;
   line-height: 1.35;
 }
-.upwork-promo .promo-cta {
-  background: var(--accent);
+.fiverr-promo .promo-cta {
+  background: #1dbf73;
   color: #fff;
   padding: 10px 14px;
   border-radius: 8px;
@@ -1752,15 +1751,13 @@ section {
 }
 
 @media (max-width: 900px) {
-  .upwork-promo { flex-direction: column; align-items: stretch; }
-  .upwork-promo .promo-cta { width: 100%; text-align: center; }
+  .fiverr-promo { flex-direction: column; align-items: stretch; }
+  .fiverr-promo .promo-cta { width: 100%; text-align: center; }
 }
 
-/* Light-theme override for the promo to keep the original bright look */
-:root[data-theme="light"] .upwork-promo {
-  background: linear-gradient(90deg,#f7fff9,#f0fff3);
-  border-color: rgba(14,172,80,0.08);
-  color: #0b0b0b;
+:root[data-theme="light"] .fiverr-promo {
+  background: linear-gradient(90deg,#f4fff9,#eafff3);
+  border-color: rgba(29,191,115,0.18);
 }
 
 /* ============================================================
@@ -2187,7 +2184,7 @@ footer a:hover { color: var(--accent); }
     <li><a href="#services">AI Services</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Work</a></li>
-    <li><a href="https://www.upwork.com/freelancers/shahzaibasif99" target="_blank" rel="noopener">Upwork</a></li>
+    <li><a href="https://www.fiverr.com/strongframework" target="_blank" rel="noopener">Fiverr</a></li>
     <li><a href="#contact">Contact</a></li>
     
   </ul>
@@ -2240,8 +2237,8 @@ footer a:hover { color: var(--accent); }
           Applied Engineer with 7+ years of experience building intelligent solutions. From <em>Automated Workflows</em> to <em>AI-powered Applications</em>, <em>AI Video Creation</em>, and <em>YouTube Automation</em>, transform complex ideas into practical solutions that deliver real business value.        </p>
         <div class="hero-ctas">
           <a href="#contact" class="btn-primary">Start a project</a>
-          <a href="https://www.upwork.com/freelancers/shahzaibasif99" target="_blank" rel="noopener" class="btn-upwork" aria-label="Open Upwork profile (opens in new tab)" title="Upwork — 100% Job Success">
-            <span class="btn-upwork-text">Upwork · 100% JSS</span>
+          <a href="https://www.fiverr.com/strongframework" target="_blank" rel="noopener" class="btn-fiverr" aria-label="View Fiverr profile (opens in new tab)" title="View my Fiverr profile">
+            <span class="btn-fiverr-text">Vetted Pro on Fiverr</span>
           </a>
           <a href="#projects" class="btn-secondary">See my work</a>
 
@@ -2254,7 +2251,7 @@ footer a:hover { color: var(--accent); }
 
         <div class="floating-chip chip-left">
           <span class="chip-label">Latency</span>
-          <strong>7 ms</strong>
+          <strong>3 ms</strong>
         </div>
 
         <div class="floating-chip chip-right">
@@ -2404,7 +2401,7 @@ footer a:hover { color: var(--accent); }
       <div class="marquee-item" role="listitem"><span>Image Analysis Lab</span> <em>ICT</em></div>
       <div class="marquee-item" role="listitem"><span>NSTP</span> <em>PK</em></div>
       <div class="marquee-item" role="listitem"><span>PTCL</span> <em>PK</em></div>
-      <div class="marquee-item" role="listitem"><span>Upwork</span> <em>Global</em></div>
+      <div class="marquee-item" role="listitem"><span>Fiverr</span> <em>Global</em></div>
 
       <!-- Duplicate sequence for smooth continuous scroll (matches tech-marquee) -->
       <div class="marquee-item" role="listitem"><span>Cyberwissen</span> <em>NL</em></div>
@@ -2418,7 +2415,7 @@ footer a:hover { color: var(--accent); }
       <div class="marquee-item" role="listitem"><span>Image Analysis Lab</span> <em>ICT</em></div>
       <div class="marquee-item" role="listitem"><span>NSTP</span> <em>PK</em></div>
       <div class="marquee-item" role="listitem"><span>PTCL</span> <em>PK</em></div>
-      <div class="marquee-item" role="listitem"><span>Upwork</span> <em>Global</em></div>
+      <div class="marquee-item" role="listitem"><span>Fiverr</span> <em>Global</em></div>
     </div>
   </div>
 
@@ -3101,7 +3098,7 @@ footer a:hover { color: var(--accent); }
         </div>
       </a> -->
 
-      <!-- <a href="https://www.fiverr.com/strongframework" target="_blank" rel="noopener" class="profile-card">
+      <a href="https://www.fiverr.com/strongframework" target="_blank" rel="noopener" class="profile-card" aria-label="View Fiverr Vetted Pro profile (opens in new tab)">
         <div class="profile-icon">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
             <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
@@ -3109,33 +3106,17 @@ footer a:hover { color: var(--accent); }
           </svg>
         </div>
         <div>
-          <div class="profile-label">Fiverr · Vetted Pro</div>
-          <div class="profile-val">AI integration services</div>
+          <div class="profile-label">Fiverr Vetted Pro</div>
+          <div class="profile-val">AI, software, and automation services</div>
         </div>
-      </a> -->
+      </a>
 
-      <!-- <a href="https://www.upwork.com/freelancers/shahzaibasif99" target="_blank" rel="noopener" class="profile-card" aria-label="Open Upwork profile (opens in new tab)">
-        <div class="profile-icon" style="background: rgba(14,172,80,0.12); border: 1px solid rgba(14,172,80,0.3); color: #0eac50;">
-          <svg width="20" height="20" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-            <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M6 11.5c0-3 2.5-6 6-6s6 3 6 6v4" />
-              <circle cx="6.8" cy="7.3" r="1.4" />
-            </g>
-          </svg>
-        </div>
-        <div>
-          <div class="profile-label">Upwork · 100% Job Success</div>
-          <div class="profile-val">Professional IT Services (Upwork). Contact for 0% commission.</div>
-        </div>
-      </a> -->
-
-        <!-- Upwork promo -->
-    <div class="upwork-promo" role="region" aria-label="Upwork promotion">
+    <div class="fiverr-promo" role="region" aria-label="Fiverr services">
       <div style="flex:1; min-width:0;">
-        <div class="promo-title">Professional IT Services (Upwork)</div>
-        <div class="promo-desc">Reliable, end-to-end software, AI, and infrastructure solutions delivered on Upwork. Proven track record, fast onboarding, and transparent pricing — contact me for direct contracts with 0% commission.</div>
+        <div class="promo-title">Work with a Fiverr Vetted Pro</div>
+        <div class="promo-desc">Explore AI, software, and automation services, from intelligent applications and workflow systems to AI video and YouTube solutions.</div>
       </div>
-      <a href="https://www.upwork.com/freelancers/shahzaibasif99" target="_blank" rel="noopener" class="promo-cta">Hire on Upwork</a>
+      <a href="https://www.fiverr.com/strongframework" target="_blank" rel="noopener" class="promo-cta">View Fiverr profile</a>
     </div>
 
     </div>
@@ -3288,9 +3269,8 @@ footer a:hover { color: var(--accent); }
 <footer>
   <div>© 2026 · Shahzaib Asif — Crafted with precision</div>
     <div class="footer-links">
-    <a href="https://www.upwork.com/freelancers/shahzaibasif99" target="_blank" rel="noopener">Upwork</a>
-    <a href="https://www.linkedin.com/in/shahzaib-asif/" target="_blank" rel="noopener">LinkedIn</a>
     <a href="https://www.fiverr.com/strongframework" target="_blank" rel="noopener">Fiverr</a>
+    <a href="https://www.linkedin.com/in/shahzaib-asif/" target="_blank" rel="noopener">LinkedIn</a>
     <a href="#contact">Contact</a>
   </div>
 </footer>
